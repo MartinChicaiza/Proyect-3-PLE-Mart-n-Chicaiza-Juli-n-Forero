@@ -1,0 +1,7 @@
+defmodule my-module
+  defspace real-numbers : integer end
+  defspace booleans : boolean end
+  defoperator plus : integer -> integer end
+  defoperator concat : string -> string end
+  defvar x : integer , y : integer , name : string , flag : boolean end
+end

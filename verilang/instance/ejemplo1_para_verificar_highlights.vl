@@ -1,0 +1,5 @@
+defmodule my-module
+  defspace real-numbers end
+  defoperator plus : real -> real end
+  defvar x : real , y : real end
+end

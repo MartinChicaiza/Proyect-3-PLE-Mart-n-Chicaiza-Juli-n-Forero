@@ -1,0 +1,10 @@
+defmodule test-types
+  defspace numbers : integer end
+  defspace texts : string end
+  defoperator add : integer -> integer end
+  defvar x : integer , y : boolean , msg : string end
+  defexpression x end
+  defexpression z end
+  defvar w : undefined-type end
+  defspace child < nonexistent-parent end
+end
